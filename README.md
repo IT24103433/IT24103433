@@ -1,53 +1,69 @@
 
 <div align="center">
 
-# M. Jadavan
+# Hey, I'm M. Jadavan! 👋
 
-### Computer Science Undergraduate | Software Engineering
+### Computer Science Undergraduate | Aspiring Software Engineer
 
-Building software, exploring systems, and continuously learning.
+**Turning ideas into software, and challenges into opportunities to learn.**
 
 <br/>
 
 <a href="https://www.linkedin.com/in/mahendran-jadavan-8a3a1b333">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:Jadavan1279@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+<a href="https://github.com/IT24103433">
+  <img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=3&section=header" width="100%" />
 
 </div>
 
+## 🚀 A Little About Me
+
+I'm **M. Jadavan**, a Computer Science undergraduate at the **Sri Lanka Institute of Information Technology (SLIIT)**, pursuing a BSc (Hons) in Computer Science.
+
+I'm passionate about building software, understanding how systems work, and exploring the technologies behind modern applications.
+
+My interests revolve around **Software Engineering, Backend Development, Distributed Systems, and Cloud Computing**.
+
+I enjoy going beyond writing code — exploring architecture, integrating technologies, solving problems, and understanding how individual components come together to create reliable software systems.
+
+- 🎓 Currently pursuing Computer Science at SLIIT.
+- 💻 Building full-stack and backend applications.
+- ☁️ Exploring cloud infrastructure and distributed architectures.
+- 🤝 Experienced in collaborative development and project leadership.
+- 🌱 Constantly learning, experimenting, and improving.
+- 🎯 Interested in software engineering internship opportunities.
+
 ---
 
-## About Me
+## 💻 My Tech Stack
 
-I'm a Computer Science undergraduate at the **Sri Lanka Institute of Information Technology (SLIIT)**, pursuing a BSc (Hons) in Computer Science.
+The technologies I work with and continue to develop my skills in.
 
-I'm particularly interested in **software engineering, backend development, distributed systems, and cloud technologies**.
-
-I enjoy understanding how software systems work under the hood, designing solutions to technical problems, and turning ideas into functional applications.
-
-- 🎓 BSc (Hons) Computer Science undergraduate at SLIIT
-- 💻 Interested in backend engineering and system design
-- ☁️ Exploring cloud computing and distributed architectures
-- 🤝 Experienced in collaborative software development
-- 🌱 Always learning and improving
-
----
-
-## Technical Skills
-
-### Programming Languages
+### Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,c,python,cs" />
 </p>
 
-### Frameworks & Development
+### Backend & Frameworks
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,dotnet,react,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=spring,dotnet" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,js" />
 </p>
 
 ### Databases, Cloud & DevOps
@@ -56,82 +72,144 @@ I enjoy understanding how software systems work under the hood, designing soluti
   <img src="https://skillicons.dev/icons?i=mysql,azure,docker,kafka,git,github,maven" />
 </p>
 
-### Other Technologies
+### Beyond the Basics
 
-- **Distributed Systems:** Raft Consensus, gRPC, Protocol Buffers, Hybrid Logical Clocks
-- **Testing:** Cypress, Unit Testing
-- **Parallel Computing:** OpenMP, MPI, CUDA
+| Area | Technologies |
+|---|---|
+| Distributed Systems | Raft Consensus, gRPC, Protocol Buffers, Hybrid Logical Clocks |
+| Testing | Cypress, Unit Testing |
+| Parallel Computing | OpenMP, MPI, CUDA |
+| Development Practices | REST APIs, CI/CD, Microservices |
 
 ---
 
-## Featured Projects
+## 🏗️ Things I've Built
 
-### 01. FleetFlow
+A selection of academic and collaborative projects where I've applied my technical knowledge to practical software development challenges.
+
+### ☁️ FleetFlow
 **Cloud-Based Fleet Management System**
 
-A collaborative full-stack fleet management application developed using a microservices-oriented architecture. The project incorporates event-driven communication and cloud deployment.
+A collaborative fleet management platform developed using a microservices-oriented architecture.
 
-**Tech Stack:** React · ASP.NET Core · C# · ADO.NET · MySQL · Apache Kafka · Docker · Microsoft Azure
+As the project leader of a four-member team, I've been involved in coordinating development and integrating technologies across the application.
 
-[View Repository →](https://github.com/IT24103433/Fleet_Flow)
+**Highlights**
+- Event-driven communication using Apache Kafka.
+- Backend development using ASP.NET Core.
+- React-based frontend.
+- Containerization and cloud deployment.
+
+`React` `C#` `ASP.NET Core` `MySQL` `Kafka` `Docker` `Azure`
+
+🔗 [Explore Repository](https://github.com/IT24103433/Fleet_Flow)
 
 ---
 
-### 02. Distributed Messaging System
+### ⚡ Distributed Messaging System
 **Fault-Tolerant Distributed Architecture**
 
-A Java-based distributed messaging system designed around a three-node cluster, demonstrating consensus, fault tolerance, message ordering, and data replication.
+A Java-based distributed messaging system designed around a three-node cluster, exploring fundamental distributed computing concepts.
 
-**Tech Stack:** Java · Raft Consensus · gRPC · Protocol Buffers · MySQL · Hybrid Logical Clocks
+**Highlights**
+- Raft consensus for leader election and log consistency.
+- Hybrid Logical Clocks for message ordering.
+- Quorum-based replication.
+- gRPC communication between nodes.
 
-[View Repository →](https://github.com/aruns-ue25/DS-Messaging-System)
+`Java` `Raft` `gRPC` `Protocol Buffers` `MySQL`
+
+🔗 [Explore Repository](https://github.com/aruns-ue25/DS-Messaging-System)
 
 ---
 
-### 03. SkillShare
+### 🤝 SkillShare
 **Peer-to-Peer Skill Exchange Platform**
 
-A collaborative full-stack web application that enables users to exchange knowledge and skills through a structured peer-to-peer platform.
+A full-stack platform that allows users to share knowledge, offer skills, and connect through structured peer-to-peer exchanges.
 
-**Tech Stack:** Java · Spring Boot · Spring Security · Hibernate · MySQL · Thymeleaf
+**Highlights**
+- User authentication and profile management.
+- Skill offering and exchange requests.
+- Messaging and notifications.
+- Exchange history and ratings.
 
-[View Repository →](https://github.com/aruns-ue25/Skill-Share)
+`Java` `Spring Boot` `Spring Security` `Hibernate` `MySQL`
+
+🔗 [Explore Repository](https://github.com/aruns-ue25/Skill-Share)
 
 ---
 
-### 04. Nadchathra Mahal
+### 🏛️ Nadchathra Mahal
 **Hall Booking Management System**
 
-A full-stack application designed to streamline hall reservations and administrative operations, with user authentication and booking management functionality.
+A full-stack booking management application designed to simplify hall reservations and administrative operations.
 
-**Tech Stack:** Java · Spring Boot · Spring Security · Spring Data JPA · Hibernate · MySQL
+**Highlights**
+- User registration and authentication.
+- Hall browsing and booking management.
+- Administrative functionalities.
+- Database-driven application architecture.
 
-[View Repository →](https://github.com/INKARAN001/Nadchathra-Mahal)
+`Java` `Spring Boot` `Spring Security` `Spring Data JPA` `MySQL`
 
----
-
-### 05. Warehouse Escape
-**3D Unity Game**
-
-A collaborative 3D warehouse-themed action and escape game featuring interactive gameplay, player movement, and combat mechanics.
-
-**Tech Stack:** Unity 6 · C# · Universal Render Pipeline (URP)
-
-[View Repository →](https://github.com/IT24103433/Warehouse-Escape)
+🔗 [Explore Repository](https://github.com/INKARAN001/Nadchathra-Mahal)
 
 ---
 
-## Connect With Me
+### 🎮 Warehouse Escape
+**3D Action & Escape Game**
 
-<p align="center">
-  <a href="https://github.com/IT24103433">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/mahendran-jadavan-8a3a1b333">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+A collaborative Unity game development project focused on creating an interactive warehouse-themed gameplay experience.
 
-<p align="center">
-  <i>Building, learning, and growing through technology.</i>
-</p>
+**Highlights**
+- 3D environment and level development.
+- Player movement and interaction.
+- Shooting and combat mechanics.
+- Gameplay and enemy encounters.
+
+`Unity 6` `C#` `URP`
+
+🔗 [Explore Repository](https://github.com/IT24103433/Warehouse-Escape)
+
+---
+
+## 📊 My GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=IT24103433&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IT24103433&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=IT24103433&theme=tokyonight&hide_border=true" width="70%" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with fellow developers, learning from experienced professionals, and exploring opportunities to grow within the software engineering industry.
+
+Whether it's discussing technology, collaborating on projects, or sharing ideas, I'd be happy to connect!
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mahendran-jadavan-8a3a1b333">
+  <img src="https://img.shields.io/badge/LinkedIn-M._Jadavan-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:Jadavan1279@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Jadavan1279%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!** ⭐
+
+*Build. Learn. Experiment. Repeat.*
+
+</div>
